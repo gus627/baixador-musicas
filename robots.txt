@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gus627.github.io/baixador-musicas/sitemap.xml
